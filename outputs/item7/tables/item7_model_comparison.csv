@@ -1,0 +1,3 @@
+Model,R²_log_scale,R²_original_scale,AIC,RMSE_original_scale
+"GLM (Gamma, log)",,0.8486,-5388.7559,0.1908
+Allometric (Power-Law),0.9765,0.9489,-5300.6019,0.1108

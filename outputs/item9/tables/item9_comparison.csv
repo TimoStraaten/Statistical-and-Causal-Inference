@@ -1,0 +1,3 @@
+Model,Coef,SE,P-value,CI_lower,CI_upper
+Naive,0.0271,0.0005,0.0,0.0261,0.0281
+Adjusted,0.0207,0.0005,0.0,0.0196,0.0217
